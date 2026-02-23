@@ -1,0 +1,13 @@
+{
+  "name": "dream-project",
+  "version": "1.0.0",
+  "description": "A simple demo project",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": ["demo", "example"],
+  "author": "",
+  "license": "MIT"
+}

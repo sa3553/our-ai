@@ -1,0 +1,4 @@
+narrator|This is the beginning of our empire.
+hero|I will protect this world.
+villain|You cannot escape fate.
+narrator|The battle has begun.

@@ -1,0 +1,20 @@
+1
+00:00:00,000 --> 00:00:04,000
+Why do things fall down?
+
+2
+00:00:04,000 --> 00:00:08,000
+Earth pulls everything toward it
+
+3
+00:00:08,000 --> 00:00:12,000
+This pull is called gravity
+
+4
+00:00:12,000 --> 00:00:16,000
+Gravity keeps us on the ground
+
+5
+00:00:16,000 --> 00:00:20,000
+Without gravity, we would float
+

@@ -1,0 +1,40 @@
+1
+00:00:00,000 --> 00:00:05,000
+Once upon a time, in a small village, there lived a curious boy named Max. He loved to explore the world around him and ask questions.
+
+2
+00:00:05,000 --> 00:00:10,000
+One day, while playing outside, Max threw a ball up in the air. He watched as it rose higher and higher, then came back down to his hand.
+
+3
+00:00:10,000 --> 00:00:14,000
+Max wondered, 'Why does the ball come back down to my hand? Why doesn't it just keep going up?'
+
+4
+00:00:14,000 --> 00:00:20,000
+A wise old scientist came to visit Max and explained that there's a force called gravity that pulls everything towards each other.
+
+5
+00:00:20,000 --> 00:00:27,000
+The scientist said, 'Gravity is like an invisible string that connects everything in the universe. It's what keeps you on the ground and what makes things fall.'
+
+6
+00:00:27,000 --> 00:00:32,000
+Max thought about this for a moment and then asked, 'So, why does the ball come back down to my hand and not just float away into space?'
+
+7
+00:00:32,000 --> 00:00:40,000
+The scientist smiled and said, 'That's because the Earth is much bigger and heavier than the ball, so its gravity pulls on the ball much stronger than the ball's gravity pulls on the Earth.'
+
+8
+00:00:40,000 --> 00:00:44,000
+Max's eyes widened with understanding. He felt like he had finally figured out a big mystery of the universe.
+
+9
+00:00:44,000 --> 00:00:50,000
+From that day on, Max looked at the world in a new way. He saw gravity at work in everything he did, from jumping up and down to playing catch with his friends.
+
+10
+00:00:50,000 --> 00:00:58,000
+And Max never forgot the wise words of the scientist: 'Gravity is a force that connects us all, and it's what makes the world a fascinating and amazing place.'
+

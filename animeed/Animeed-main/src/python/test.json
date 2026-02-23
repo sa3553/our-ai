@@ -1,0 +1,18 @@
+[
+  {
+    "scene": "A high school physics teacher stands in front of a whiteboard, drawing a simple diagram of the Earth and an object falling towards it.",
+    "prompt": "The teacher explains that gravity is a force that pulls objects towards each other, and that the Earth's gravity is what keeps us on the ground."
+  },
+  {
+    "scene": "An anime character is floating in space, watching as a nearby asteroid is pulled towards a planet.",
+    "prompt": "The character's friend explains that gravity is what's causing the asteroid to move towards the planet, and that it's a universal force that affects everything with mass."
+  },
+  {
+    "scene": "A group of students are conducting an experiment, dropping objects of different weights from the same height to demonstrate the effects of gravity.",
+    "prompt": "As they observe the objects falling at the same rate, the teacher explains that gravity pulls everything towards the Earth with the same acceleration, regardless of weight or size."
+  },
+  {
+    "scene": "An anime character is playing a game of catch with a friend, and as they toss a ball back and forth, the character's friend explains that gravity is what's pulling the ball down towards the ground.",
+    "prompt": "The character realizes that gravity is an invisible force that's always at work, shaping the world around us in subtle but important ways."
+  }
+]
